@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.896.1](https://github.com/windmill-labs/windmill/compare/v1.896.0...v1.896.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **apps:** require the app policy on value deploys ([#12829](https://github.com/windmill-labs/windmill/issues/12829)) ([708643b](https://github.com/windmill-labs/windmill/commit/708643b879144df7b88ecc3e92de858b67ad5db2))
+
 ## [1.896.0](https://github.com/windmill-labs/windmill/compare/v1.895.1...v1.896.0) (2026-12-02)
 
 
